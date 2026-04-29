@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Generador de Villanos</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #111;
+      color: #eee;
+      padding: 20px;
+    }
+    input, textarea {
+      width: 100%;
+      margin: 10px 0;
+      padding: 10px;
+    }
+    button {
+      padding: 10px;
+      background: #444;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    .output {
+      margin-top: 20px;
+      background: #222;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🧠 Generador de Villanos</h1>
+
+<input id="contexto" placeholder="Ej: western oscuro, sci-fi, Colombia...">
+
+<select id="motivacion">
+  <option>control</option>
+  <option>caos</option>
+  <option>redención</option>
+</select>
+
+<button onclick="generar()">Generar personaje</button>
+
+<div class="output" id="resultado"></div>
+
+<script>
+function generar() {
+  const contexto = document.getElementById("contexto").value;
+  const motivacion = document.getElementById("motivacion").value;
+
+  const personaje = `
+Villano en contexto ${contexto}, motivado por ${motivacion},
+hombre imponente, rostro frío, estética oscura,
+
+full body, low angle, cinematic,
+dramatic lighting, stormy atmosphere,
+ultra realistic, 8k, highly detailed
+  `;
+
+  document.getElementById("resultado").innerText = personaje;
+}
+</script>
+
+</body>
+</html>
